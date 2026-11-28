@@ -1,0 +1,24 @@
+{
+  "name": "Moj Z Market — Kartica pogodnosti",
+  "short_name": "Moj Z Market",
+  "description": "Kartica pogodnosti u telefonu: bonus, kuponi, akcije, digitalni računi i prodavnice Z Marketa.",
+  "lang": "sr-Latn-BA",
+  "start_url": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#F2F4F8",
+  "background_color": "#F2F4F8",
+  "icons": [
+    {
+      "src": "tenants/zmarketi/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "tenants/zmarketi/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
